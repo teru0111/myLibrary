@@ -7,6 +7,7 @@
   [functional graph, 閉路に収束させる] https://atcoder.jp/contests/abc488/tasks/abc488_d
   [数列, K 回操作] https://atcoder.jp/contests/typical90/tasks/typical90_bf
   [難易度微増, 数列, K 回操作] https://atcoder.jp/contests/abc241/tasks/abc241_e
+  [応用, 問題のグラフへの帰着] https://atcoder.jp/contests/abc258/tasks/abc258_e
   ------------------------------------------*/
 
   int m=30; // 十分大きな値 2^m 
