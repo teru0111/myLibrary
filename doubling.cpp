@@ -3,6 +3,10 @@
   ある状態から 2^i 回遷移した結果を計算する。
   Functional Graph, LCA, 数列に K 回操作するなど。
   2^(i+1) = 2^i + 2^i より、dp[i+1] は dp[i] の値のみに依存
+  [functional graph, K回移動] https://atcoder.jp/contests/abc167/tasks/abc167_d
+  [functional graph, 閉路に収束させる] https://atcoder.jp/contests/abc488/tasks/abc488_d
+  [数列, K 回操作] https://atcoder.jp/contests/typical90/tasks/typical90_bf
+  [難易度微増, 数列, K 回操作] https://atcoder.jp/contests/abc241/tasks/abc241_e
   ------------------------------------------*/
 
   int m=30; // 十分大きな値 2^m 
