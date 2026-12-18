@@ -36,7 +36,9 @@
     頂点 v に x 加算  : bit.add(et.in[v], x);
     v の部分木の和    : bit.sum(et.in[v], et.out[v]);
     (セグ木に載せれば部分木の max / min も取れる。初期化は seg[et.in[v]] = a[v] または a[et.order[i]])
-
+    [一点更新, 部分木の和] https://atcoder.jp/contests/abc479/tasks/abc479_e
+    [一点更新, 部分木の和] https://atcoder.jp/contests/abc406/tasks/abc406_f
+    
 【使い方2】パスクエリ: 頂点の値を一点更新 + パスの和
     考え方: 頂点 v の値は「v の部分木に含まれる全頂点の (根→その頂点) の和」に効く
            → 部分木の区間に加算して、一点取得すれば 根→u の和 になる。
